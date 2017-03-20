@@ -7,6 +7,34 @@ Requests must include `Content-Type: application/json; Accept: application/json`
 
 **Paper JSON Schema**
 
+**UPDATED**
+
+```json
+{
+    "_id": "58d014dc43755a31d0d870e2",
+    "title": "New test paper 2",
+    "owner": {
+        "_id": "58b9c5315bbae90fec26115f",
+        "fullName": "Ike Wang",
+        "firstName": "Ike",
+        "lastName": "Wang"
+    },
+    "url": "https://capefs.s3.amazonaws.com/1490031836047",
+    "preferences": ["I am ok with direct edits", "I want proofreaders to use Track Changes"],
+    "needs": ["I need help with grammar", "I need help with content"],
+    "proofreaders": [{
+        "user": {
+            "_id": "58b9c5315bbae90fec26115f",
+            "fullName": "Ike Wang",
+            "firstName": "Ike",
+            "lastName": "Wang"
+        },
+        "responded": true,
+        "url": "https://capefs.s3.amazonaws.com/1490031581604"
+    }]
+}
+```
+
 Key | Value
 --- | -----
 _id | The unique id assigned to the paper.
